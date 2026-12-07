@@ -23,6 +23,7 @@ A secure full stack application where each user signs up, logs in and manages **
 10. [Testing](#10-testing)
 11. [Sample test credentials](#11-sample-test-credentials)
 12. [Known limitations](#12-known-limitations)
+13. [Screenshots](#13-screenshots)
 
 ---
 
@@ -474,7 +475,7 @@ All screenshots are located in `docs/screenshots/`.
 ![Duplicate Account](docs/screenshots/duplicate.png)
 
 ### 13.5 MongoDB Database
-![MongoDB Employees](docs/screenshots/mongoemployee.png)
+![MongoDB Employees](docs/screenshots/mongoemployees.png)
 ![MongoDB Users](docs/screenshots/mongousers.png)
 
 ### 13.6 Docker Deployment
