@@ -1,0 +1,154 @@
+/* Theme: deep navy chrome, cool slate surfaces, one teal accent for actions. */
+:root {
+  --app-navy: #1d3557;
+  --app-ink: #1b2733;
+  --app-muted: #5c6b7a;
+  --app-surface: #f3f6f9;
+  --app-panel: #ffffff;
+  --app-line: #dfe6ed;
+  --app-accent: #24748a;
+  --app-accent-dark: #1b5c6e;
+
+  --bs-body-font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --bs-body-color: var(--app-ink);
+  --bs-body-bg: var(--app-surface);
+  --bs-link-color: var(--app-accent);
+  --bs-link-color-rgb: 36, 116, 138;
+  --bs-link-hover-color: var(--app-accent-dark);
+  --bs-link-hover-color-rgb: 27, 92, 110;
+  --bs-primary: var(--app-accent);
+  --bs-primary-rgb: 36, 116, 138;
+  --bs-border-color: var(--app-line);
+}
+
+body { min-height: 100vh; line-height: 1.55; }
+
+/* Bootstrap paints inputs and tables with the body colour; keep them white on the slate page */
+.form-control, .form-select { background-color: #fff; }
+.form-control:disabled { background-color: #e9eef3; }
+
+/* Buttons pick up the accent instead of Bootstrap's default blue */
+.btn-primary {
+  --bs-btn-bg: var(--app-accent);
+  --bs-btn-border-color: var(--app-accent);
+  --bs-btn-hover-bg: var(--app-accent-dark);
+  --bs-btn-hover-border-color: var(--app-accent-dark);
+  --bs-btn-active-bg: var(--app-accent-dark);
+  --bs-btn-active-border-color: var(--app-accent-dark);
+  --bs-btn-disabled-bg: var(--app-accent);
+  --bs-btn-disabled-border-color: var(--app-accent);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--app-accent);
+  --bs-btn-border-color: var(--app-accent);
+  --bs-btn-hover-bg: var(--app-accent);
+  --bs-btn-hover-border-color: var(--app-accent);
+  --bs-btn-active-bg: var(--app-accent-dark);
+  --bs-btn-active-border-color: var(--app-accent-dark);
+}
+.form-control:focus, .form-check-input:focus, .btn:focus-visible {
+  border-color: var(--app-accent);
+  box-shadow: 0 0 0 0.2rem rgba(36, 116, 138, 0.3);
+}
+.form-check-input:checked { background-color: var(--app-accent); border-color: var(--app-accent); }
+
+/* Keyboard users can jump past the navbar */
+.skip-link {
+  position: absolute; left: 0.5rem; top: -3rem; z-index: 2000;
+  background: #fff; color: var(--app-ink); padding: 0.5rem 0.75rem; border-radius: 0.25rem;
+}
+.skip-link:focus { top: 0.5rem; }
+
+.app-navbar { background: var(--app-navy); }
+.app-navbar .navbar-brand { font-weight: 600; letter-spacing: 0.01em; }
+.app-navbar .nav-link.active { color: #fff; box-shadow: inset 0 -2px 0 #a8dadc; }
+
+.app-main { padding-top: 2rem; padding-bottom: 4rem; }
+
+.page-head {
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  align-items: flex-end; justify-content: space-between; margin-bottom: 1.25rem;
+}
+.page-title { font-size: 1.75rem; font-weight: 600; margin-bottom: 0.25rem; }
+
+.panel {
+  background: var(--app-panel);
+  border: 1px solid var(--app-line);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+.panel.p-0 { overflow: hidden; }
+
+.search-bar .form-label { color: var(--app-muted); }
+
+.results-bar {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; justify-content: space-between; align-items: center;
+  padding: 0.75rem 1.25rem; background: #e8f2f4; border-bottom: 1px solid var(--app-line);
+  font-size: 0.925rem;
+}
+
+.state-box { text-align: center; padding: 3.5rem 1.5rem; }
+
+.employee-table { --bs-table-bg: #fff; --bs-table-hover-bg: #f6f9fb; }
+.table-actions { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; }
+.employee-table thead th {
+  font-size: 0.8rem; font-weight: 600; color: var(--app-muted);
+  background: #f8fafc; border-bottom-width: 1px; padding: 0.75rem 1rem;
+}
+.employee-table td { padding: 0.75rem 1rem; }
+.employee-name { font-weight: 600; color: var(--app-ink); text-decoration: none; }
+.employee-name:hover { color: var(--app-accent); text-decoration: underline; }
+.tabular { font-variant-numeric: tabular-nums; }
+.min-w-0 { min-width: 0; }
+
+.avatar {
+  border-radius: 50%; object-fit: cover; flex-shrink: 0;
+  background: #e4ebf2; border: 1px solid var(--app-line);
+}
+.avatar-lg { border-radius: 0.75rem; border-width: 3px; border-color: #fff; box-shadow: 0 0 0 1px var(--app-line); }
+
+/* Narrow column for forms and details, like the reference design */
+.form-page { max-width: 760px; margin: 0 auto; }
+.back-link { display: inline-block; margin-bottom: 0.75rem; }
+
+.picture-preview {
+  width: 96px; height: 96px; object-fit: cover; border-radius: 0.75rem;
+  border: 1px solid var(--app-line); background: #e4ebf2; flex-shrink: 0;
+}
+
+.details-head { display: flex; gap: 1.25rem; align-items: center; margin-bottom: 1.5rem; }
+.details-list { margin: 0 0 1.5rem; border-top: 1px solid var(--app-line); }
+.details-row {
+  display: grid; grid-template-columns: 11rem 1fr; gap: 1rem;
+  padding: 0.65rem 0; border-bottom: 1px solid var(--app-line);
+}
+.details-row dt { font-weight: 500; color: var(--app-muted); }
+.details-row dd { margin: 0; overflow-wrap: anywhere; }
+
+.auth-wrap { display: flex; justify-content: center; padding-top: 2rem; }
+.auth-card {
+  width: 100%; max-width: 26rem; background: var(--app-panel);
+  border: 1px solid var(--app-line); border-top: 4px solid var(--app-accent);
+  border-radius: 0.5rem; padding: 2rem;
+}
+.auth-footer { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--app-line); text-align: center; color: var(--app-muted); }
+
+.not-found { max-width: 32rem; margin: 2rem auto; }
+.not-found-code { font-size: 4.5rem; font-weight: 600; color: var(--app-line); line-height: 1; margin-bottom: 0.5rem; }
+
+.app-toasts { position: fixed !important; z-index: 1100; }
+
+@media (max-width: 575.98px) {
+  .app-main { padding-top: 1.25rem; }
+  .panel { padding: 1rem; }
+  .auth-card { padding: 1.5rem; }
+  .details-head { flex-direction: column; align-items: flex-start; }
+  .details-row { grid-template-columns: 1fr; gap: 0.15rem; }
+  .employee-table td, .employee-table thead th { padding: 0.6rem 0.5rem; }
+  .employee-table .min-w-0 { max-width: 11rem; }
+  .table-actions { flex-direction: column; align-items: stretch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

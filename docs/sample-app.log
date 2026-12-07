@@ -1,0 +1,45 @@
+{"level":"info","message":"MongoDB connected: mongodb://localhost:27017/comp3123_assignment2 (db: comp3123_assignment2)","timestamp":"2026-11-09T01:48:43.127Z"}
+{"level":"info","message":"Server started on port 5000 (development); CORS origin(s): http://localhost:3000","timestamp":"2026-11-09T01:48:43.130Z"}
+{"level":"http","message":"GET /health 200 4.1ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:48:46.584Z"}
+{"level":"info","message":"User signed up: usera (6af126a92f8f0d67326d0b22)","timestamp":"2026-11-09T01:49:29.808Z"}
+{"level":"http","message":"POST /api/v1/user/signup 201 387.8ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:29.810Z"}
+{"level":"info","message":"User signed up: userb (6af126a92f8f0d67326d0b25)","timestamp":"2026-11-09T01:49:30.244Z"}
+{"level":"http","message":"POST /api/v1/user/signup 201 417.7ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.248Z"}
+{"level":"warn","message":"Signup rejected: duplicate username","timestamp":"2026-11-09T01:49:30.254Z"}
+{"level":"warn","message":"POST /api/v1/user/signup 409 7.9ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.257Z"}
+{"level":"warn","message":"Signup rejected: duplicate email","timestamp":"2026-11-09T01:49:30.261Z"}
+{"level":"warn","message":"POST /api/v1/user/signup 409 3.5ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.261Z"}
+{"level":"warn","message":"Validation failed POST /api/v1/user/signup fields=username,email,password","timestamp":"2026-11-09T01:49:30.265Z"}
+{"level":"warn","message":"POST /api/v1/user/signup 400 3.8ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.268Z"}
+{"level":"info","message":"Login succeeded: usera (6af126a92f8f0d67326d0b22)","timestamp":"2026-11-09T01:49:30.577Z"}
+{"level":"http","message":"POST /api/v1/user/login 200 305.7ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.578Z"}
+{"level":"info","message":"Login succeeded: userb (6af126a92f8f0d67326d0b25)","timestamp":"2026-11-09T01:49:30.952Z"}
+{"level":"http","message":"POST /api/v1/user/login 200 372.8ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:30.956Z"}
+{"level":"warn","message":"Login failed for \"usera\" ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.289Z"}
+{"level":"warn","message":"POST /api/v1/user/login 401 333.5ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.292Z"}
+{"level":"warn","message":"Validation failed POST /api/v1/user/login fields=,password","timestamp":"2026-11-09T01:49:31.294Z"}
+{"level":"warn","message":"POST /api/v1/user/login 400 1.1ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.295Z"}
+{"level":"warn","message":"Auth failed: missing token GET /api/v1/emp/employees ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.297Z"}
+{"level":"warn","message":"GET /api/v1/emp/employees 401 1.7ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.299Z"}
+{"level":"warn","message":"Auth failed: invalid token GET /api/v1/emp/employees ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.300Z"}
+{"level":"warn","message":"GET /api/v1/emp/employees 401 1.1ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.301Z"}
+{"level":"warn","message":"Auth failed: expired token GET /api/v1/emp/employees ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.342Z"}
+{"level":"warn","message":"GET /api/v1/emp/employees 401 5.4ms user=anonymous ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.346Z"}
+{"level":"info","message":"Employee created 6af126ab2f8f0d67326d0b2d by user=6af126a92f8f0d67326d0b22 (with picture)","timestamp":"2026-11-09T01:49:31.362Z"}
+{"level":"http","message":"POST /api/v1/emp/employees 201 16.1ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.363Z"}
+{"level":"info","message":"Employee created 6af126ab2f8f0d67326d0b30 by user=6af126a92f8f0d67326d0b22","timestamp":"2026-11-09T01:49:31.373Z"}
+{"level":"http","message":"POST /api/v1/emp/employees 201 7.1ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.374Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 409 8.8ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.384Z"}
+{"level":"info","message":"Employee created 6af126ab2f8f0d67326d0b36 by user=6af126a92f8f0d67326d0b25","timestamp":"2026-11-09T01:49:31.390Z"}
+{"level":"http","message":"POST /api/v1/emp/employees 201 5.0ms user=6af126a92f8f0d67326d0b25 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.390Z"}
+{"level":"warn","message":"Validation failed POST /api/v1/emp/employees fields=first_name,email,salary,date_of_joining","timestamp":"2026-11-09T01:49:31.396Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 400 5.2ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.398Z"}
+{"level":"warn","message":"Validation failed POST /api/v1/emp/employees fields=user","timestamp":"2026-11-09T01:49:31.402Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 400 4.8ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.403Z"}
+{"level":"warn","message":"Upload rejected (bad type) user=6af126a92f8f0d67326d0b22","timestamp":"2026-11-09T01:49:31.409Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 400 4.3ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.409Z"}
+{"level":"info","message":"Deleted upload b8e15d20-46f0-4f14-8636-351b9850139f.png","timestamp":"2026-11-09T01:49:31.415Z"}
+{"level":"warn","message":"Upload rejected (content does not match type) user=6af126a92f8f0d67326d0b22","timestamp":"2026-11-09T01:49:31.415Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 400 5.5ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.416Z"}
+{"level":"warn","message":"Upload rejected (LIMIT_FILE_SIZE) user=6af126a92f8f0d67326d0b22","timestamp":"2026-11-09T01:49:31.463Z"}
+{"level":"warn","message":"POST /api/v1/emp/employees 400 44.2ms user=6af126a92f8f0d67326d0b22 ip=127.0.0.1","timestamp":"2026-11-09T01:49:31.465Z"}
