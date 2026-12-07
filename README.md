@@ -6,8 +6,7 @@ A secure full stack application where each user signs up, logs in and manages **
 * **Frontend:** React (Vite), `react-router-dom`, Axios and React-Bootstrap.
 * **Deployment:** Docker Compose with four services: `mongo`, `mongo-express`, `backend` and `frontend`.
 
-> Replace `STUDENT_ID` in the repository and folder name with your student number:
-> `101572255_comp3123_assignment2_reactjs`
+**Repository:** `101572255_comp3123_assignment2_reactjs`
 
 ---
 
@@ -57,7 +56,7 @@ React page -> employeeApi.js -> shared Axios instance
 ## 2. Project structure
 
 ```
-STUDENTNUMBER_comp3123_assignment2_reactjs/
+101572255_comp3123_assignment2_reactjs/
 ├── docker-compose.yml          # 4 services + named volumes
 ├── .env.example                # variables for Docker Compose (copy to .env)
 ├── .gitignore
@@ -102,8 +101,8 @@ STUDENTNUMBER_comp3123_assignment2_reactjs/
 ### 3.1 Clone
 
 ```bash
-git clone https://github.com/<Fliqzz>/101572255_comp3123_assignment2_reactjs.git
-cd STUDENTNUMBER_comp3123_assignment2_reactjs
+git clone https://github.com/Fliqzz/101572255_comp3123_assignment2_reactjs.git
+cd 101572255_comp3123_assignment2_reactjs
 ```
 
 ### 3.2 Option A: Docker Compose (recommended)
@@ -437,3 +436,46 @@ Non-sensitive accounts used for marking (create them via the signup page or the 
 * The `VITE_API_URL` is fixed at build time. Changing it requires rebuilding the frontend image.
 * Search matches `department` and `position` only, with no pagination (fine for the expected data size).
 * There are no automated unit tests in the repository; testing is done with the Postman collection and the UI checklist.
+
+## 13. Screenshots
+
+All screenshots are located in `docs/screenshots/`.
+
+### 13.1 Login and Signup
+![Signup](docs/screenshots/signup.png)
+![Account Created](docs/screenshots/accountcreated.png)
+![Signup User B](docs/screenshots/signupuserb.png)
+![Login](docs/screenshots/login.png)
+![Login User A](docs/screenshots/logina.png)
+![Invalid Login](docs/screenshots/invalidlogin.png)
+![Logout](docs/screenshots/logout.png)
+
+### 13.2 Employee Management
+![Employee List](docs/screenshots/employeelist.png)
+![Add Employee](docs/screenshots/addemployee.png)
+![Employee Added](docs/screenshots/employeeadded.png)
+![Employee Details](docs/screenshots/employeedetails.png)
+![Employee ID](docs/screenshots/employeeid.png)
+![Update Employee](docs/screenshots/updateemployee.png)
+![Employee Updated](docs/screenshots/employeeupdated.png)
+![Employee Deleted](docs/screenshots/employeedeleted.png)
+
+### 13.3 Profile Pictures and Search
+![Employee Picture](docs/screenshots/employeepicture.png)
+![Profile Picture](docs/screenshots/pfp.png)
+![Search Results](docs/screenshots/searchlist.png)
+![Additional Search Results](docs/screenshots/searchlist2.png)
+![List Employees](docs/screenshots/listemployee.png)
+![Invalid File Size](docs/screenshots/wrongfilesize.png)
+
+### 13.4 API Testing
+![Health Check](docs/screenshots/postmanhealth.png)
+![Signup User A](docs/screenshots/postmansignupa.png)
+![Duplicate Account](docs/screenshots/duplicate.png)
+
+### 13.5 MongoDB Database
+![MongoDB Employees](docs/screenshots/mongoemployee.png)
+![MongoDB Users](docs/screenshots/mongousers.png)
+
+### 13.6 Docker Deployment
+![Docker Deployment](docs/screenshots/dockerdeployment.png)
